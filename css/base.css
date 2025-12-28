@@ -1,0 +1,458 @@
+@font-face {
+    font-family: "Estedad";
+    src: url("fonts/estedad/Estedad-Light.woff2") format("woff2");
+    font-weight: 300;
+    font-style: normal;
+    /* light */
+}
+
+@font-face {
+    font-family: "Estedad";
+    src: url("fonts/estedad/Estedad-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    /* regular */
+}
+
+@font-face {
+    font-family: "Estedad";
+    src: url("fonts/estedad/Estedad-Medium.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    /* medium */
+}
+
+@font-face {
+    font-family: "Estedad";
+    src: url("fonts/estedad/Estedad-SemiBold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    /* bold */
+}
+
+@font-face {
+    font-family: "Estedad";
+    src: url("fonts/estedad/Estedad-Black.woff2") format("woff");
+    font-weight: 900;
+    font-style: normal;
+    /* heavy */
+}
+
+:root{
+    --plyr-color-main: #FAAF39;
+}
+
+::selection {
+    background: #0E4663;
+    color:white;
+}
+::-moz-selection {
+    background: #0E4663;
+    color:white;
+}
+
+/*
+More Template Custom CSS Here...
+ */
+body{
+    font-family: 'Estedad', tahoma, serif;
+}
+
+.container-standard {
+    max-width: min(90%,70rem);
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .container-standard-wide {
+    max-width: min(100%,85rem);
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  @media only screen and (max-width: 640px) {
+    .container-standard-mobile-full-width {
+      max-width: 100%;
+    }
+  }
+
+
+  /* BODY PATERN START */
+
+  .radial-gradient-pattern1{
+    background: radial-gradient(circle, #E523C7, transparent);
+    filter: blur(30px);
+  }
+  
+  .radial-gradient-pattern2{
+    background: radial-gradient(circle, #3870A3, transparent);
+    filter: blur(30px);
+  }
+  
+  /* BODY PATERN END */
+
+
+  .custom-shadow {
+    box-shadow: inset 0px 3px 18px 0px rgba(154, 146, 210, 0.3),
+                inset 0px 38px 100px -48px rgba(202, 172, 255, 0.3),
+                inset 0px 4px 11px -4px rgba(255, 255, 255, 0.3);
+  } 
+
+.grand-button{
+  box-shadow: 70px -24px 100px 0px rgba(29, 198, 227, 0.25),
+  -43px 19px 100px 0px rgba(159, 32, 238, 0.25);
+  position: relative;
+  @apply bg-primary-900/20 rounded-full flex gap-2 items-center justify-center  text-gray-200;
+}
+
+
+  .grand-button::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 2px;
+    border-radius: 9999px;
+    background: linear-gradient(210deg ,#1BC9E2, #FFFFFF00, #A020F0);
+    -webkit-mask: linear-gradient(white, white) content-box, linear-gradient(white, white);
+     mask: linear-gradient(white, white) content-box, linear-gradient(white, white);
+    -webkit-mask-composite: destination-out;
+    mask-composite: exclude;
+    background-size: 280% 200%;
+    background-position: -100% 50%;
+    transition: background-position 0.5s ease-in-out;
+  }
+
+
+  .grand-button:hover::before {
+    background-position: 100% 50%;
+  }
+
+
+
+  .codepen-button {
+    display: block;
+    cursor: pointer;
+    color: white;
+    margin: 0 auto;
+    position: relative;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 6px;
+    overflow: hidden;
+    padding: 3px;
+    isolation: isolate;
+  }
+  
+  .codepen-button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 400%;
+    height: 100%;
+    background: linear-gradient(115deg,#4fcf70,#fad648,#a767e5,#12bcfe,#44ce7b);
+    background-size: 25% 100%;
+    animation: an-at-keyframe-css-at-rule-that-translates-via-the-transform-property-the-background-by-negative-25-percent-of-its-width-so-that-it-gives-a-nice-border-animation_-We-use-the-translate-property-to-have-a-nice-transition-so-it_s-not-a-jerk-of-a-start-or-stop .75s linear infinite;
+    animation-play-state: paused;
+    translate: -5% 0%;
+    transition: translate 0.25s ease-out;
+  }
+  
+  .codepen-button:hover::before {
+    animation-play-state: running;
+    transition-duration: 0.75s;
+    translate: 0% 0%;
+  }
+  
+  @keyframes an-at-keyframe-css-at-rule-that-translates-via-the-transform-property-the-background-by-negative-25-percent-of-its-width-so-that-it-gives-a-nice-border-animation_-We-use-the-translate-property-to-have-a-nice-transition-so-it_s-not-a-jerk-of-a-start-or-stop {
+    to {
+      transform: translateX(-25%);
+    }
+  }
+
+
+
+
+
+
+
+
+
+  .grand-card{
+    border-radius: 8px;
+    @apply  relative overflow-hidden;
+  }
+
+  .grand-card::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 2px;
+    border-radius: 8px;
+    background: linear-gradient(140deg, #9A20E7CC, #919EC600, #4CCDCC00, #1DC7E280);
+    -webkit-mask: linear-gradient(white, white) content-box, linear-gradient(white, white);
+     mask: linear-gradient(white, white) content-box, linear-gradient(white, white);
+    -webkit-mask-composite: destination-out;
+    mask-composite: exclude;
+  }
+
+  .grand-card-bg{
+    @apply  flex flex-col gap-3 relative px-4 pb-8 pt-12 overflow-hidden h-full;
+  }
+
+  .grand-card-bg:before {
+    content: '';
+    position: absolute;
+    z-index: -2;
+    top: -24px;
+    left: -24px;
+    background: #A020F01A;
+    height: 32px;
+    width: 32px;
+    border-radius: 32px;
+    transform: scale(1);
+    transform-origin: 50% 50%;
+    transition: transform 0.35s ease-out;
+  }
+
+  .grand-card-bg:hover:before {
+    transform: scale(28);
+  }
+
+  .card-corner{
+    background-color: #A020F01A;
+    @apply flex justify-start items-end pb-8 pr-12 absolute size-[130px] rounded-[100px] -top-[53px] -left-[29px] border border-white/40 z-[2];
+  }
+
+  .grand-card-bg:hover .card-corner{
+    transition: all 0.5s ease-out;
+    border: none;
+    @apply bg-transparent;
+  }
+
+
+  /* PORTFOLIO CATEGORIES STYLES START */
+
+.cirBox{
+  @apply relative rounded-full bg-primary-900 flex items-center justify-center size-20 z-[1] -translate-x-10;
+}
+
+
+.cirBox::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 3px;
+  border-radius: 9999px;
+  background: linear-gradient(230deg ,#1BC9E2, #FFFFFF00, #A020F0);
+  -webkit-mask: linear-gradient(white, white) content-box, linear-gradient(white, white);
+   mask: linear-gradient(white, white) content-box, linear-gradient(white, white);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+}
+
+
+.mainBox{
+  @apply relative;
+}
+
+
+.mainBox::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  background: linear-gradient(210deg ,#FFFFFF4D, #00000000, #FFFFFF4D);
+  -webkit-mask: linear-gradient(white, white) content-box, linear-gradient(white, white);
+   mask: linear-gradient(white, white) content-box, linear-gradient(white, white);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  @apply rounded-l-full;
+}
+
+
+.mainBox2{
+  @apply relative rounded-md;
+}
+
+
+.mainBox2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  background: linear-gradient(143deg ,#FFFFFF4D, #00000000, #FFFFFF4D);
+  -webkit-mask: linear-gradient(white, white) content-box, linear-gradient(white, white);
+   mask: linear-gradient(white, white) content-box, linear-gradient(white, white);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  @apply rounded-md pointer-events-none;
+}
+
+
+  /* PORTFOLIO CATEGORIES STYLES END */
+
+
+
+  #portfolioSwiper .swiper-slide {
+    @apply scale-90 transition-all duration-500 ease-in-out;
+  }
+  
+  #portfolioSwiper .swiper-slide-active {
+    @apply scale-110;
+  }
+  
+  #portfolioSwiper .swiper-slide-prev,
+  #portfolioSwiper .swiper-slide-next {
+    @apply scale-95;
+  }
+  
+
+
+
+/* ABOUT STYLES START */
+
+.offLamp{
+
+  @apply contrast-0 drop-shadow-2xl brightness-0 grayscale;
+  transition: filter 0.3s ease-in-out;
+  will-change: filter;
+
+}
+
+.onLamp {
+  @apply contrast-100 drop-shadow-none brightness-100 grayscale-0;
+  transition: filter 0.3s ease-in-out;
+  will-change: filter;
+}
+
+.offOpacity{
+  opacity: 0.2;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.onOpacity{
+  opacity: 1;
+  transition: opacity 0.5s ease-in-out;
+}
+
+
+
+
+@keyframes floating-space {
+  0% {
+    transform: translate(0, 0) scale(1);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+  }
+  25% {
+    transform: translate(5px, 5px) scale(1.01);
+    box-shadow: 0px 12px 22px rgba(0, 0, 0, 0.25);
+  }
+  50% {
+    transform: translate(0, 0) scale(1);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+  }
+  75% {
+    transform: translate(-5px, -5px) scale(0.99);
+    box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.2);
+  }
+  100% {
+    transform: translate(0, 0) scale(1);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.floating {
+  animation: floating-space 4s ease-in-out infinite;
+  transition: transform 0.4s ease-in-out;
+}
+
+
+
+
+
+
+/* ABOUT STYLES END */
+
+.btn-underline {
+  cursor: pointer;
+  position: relative;
+  border: none;
+  background: none;
+  transition-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1);
+  transition-duration: 400ms;
+  transition-property: color;
+}
+
+.btn-underline:focus:after,
+.btn-underline:hover:after {
+  width: 100%;
+  left: 0%;
+}
+
+.btn-underline:after {
+  content: "";
+  pointer-events: none;
+  bottom: -10px;
+  left: 50%;
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  @apply bg-gray-300;
+  transition-timing-function: cubic-bezier(0.25, 0.8, 0.25, 1);
+  transition-duration: 400ms;
+  transition-property: width, left;
+}
+
+
+
+
+
+
+.orbit {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  position: relative;
+  margin: 50px auto;
+}
+
+.planet-wrapper {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  animation: spin 4s linear infinite;
+}
+
+.planet {
+  width: 10px;
+  height: 10px;
+  background: radial-gradient(circle, #8B93DD, #6851C2);
+  box-shadow: 0 0 10px #8B93DD;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 45%;
+  transform: translateX(50px) translateY(-50%);
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+
+/* NEW */
+
+.typed-cursor {
+  @apply bg-gray-300 !font-light ;
+}
+
